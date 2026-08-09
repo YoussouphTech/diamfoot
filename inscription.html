@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Inscription</title>
+        <style>
+.B1 .btn_inscription{
+    width: 100%;
+    height: 50PX;
+    border-radius: 40PX;
+    background: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 20PX;
+    font-weight: 600;
+    box-shadow: 0 0 10PX ;
+}
+
+body{
+display: flex;
+background-attachment: fixed;
+justify-content: center;
+background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('d1.webp');
+background-size: cover;
+min-height: 150vh;
+background-repeat: no-repeat;
+margin: 0;
+padding: 0;
+}
+
+        </style>
+    </head>
+
+    <body>
+    <a class="logo" href="index.html"><img src="logo.jpg" alt="logo"></a>
+    <a id="acceuil" href="index.html">--Retourner à la page d'acceuil--</a>
+
+        <div class="B1">
+            <form action="">
+                <h1>S'inscrire</h1>
+                <div class="infos_user">
+                    <input type="text" placeholder="Prénom" required>
+                    <input type="text" placeholder="Nom" required>
+                    <input type="tel" placeholder="Numéro De Téléphone" required>
+                </div>
+                <div class="infos_user">
+                    <input type="password" placeholder=" Créer un Mot de passe" required>
+                    <input type="password" placeholder="Confirmation du mot de passe" required>
+                </div>
+                <div class="S'inscrire">
+                    <button class="btn_inscription" type="submit">S'inscrire</button>
+                </div>
+                <div class="inscription">
+                    <p>Vous avez déjà un compte ?</p>
+                    <a href="connexion.html">Se connecter.</a>
+                </div>
+            </form>
+        </div>
+    <div class="pied"></div>
+    </body>
+</html>

@@ -1,0 +1,163 @@
+body{
+display: flex;
+background-attachment: fixed;
+justify-content: center;
+background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('d4.webp');
+background-size: cover;
+height: 150vh;
+background-repeat: no-repeat;
+margin: 0;
+padding: 0;
+position: relative;
+}
+
+.B1{
+    border: 2px solid rgb(40, 42, 70);
+    background: transparent;
+    color: rgb(13, 13, 13);
+    width: 400px;
+    backdrop-filter: blur(5px);
+    padding: 10px 40px;
+    border-radius: 25px;
+    box-shadow: 0 0 10px burlywood;
+    position: absolute;
+    top: 10%;
+}
+
+.B1 h1{
+    font-size: 50PX;
+    text-align: center;
+}
+
+.B1 .infos_user{
+    position: relative;
+    width: 100%;
+    height: 50%;
+    margin: 20px 0;
+}
+
+.infos_user input{
+height: 100%;    
+width: 100%;
+background: transparent;
+border: 2PX solid;
+border-radius: 100px;
+font-size: 20PX;
+color:white;
+padding: 20PX 1PX 20PX 20PX;
+}
+
+input::placeholder{
+    color: white;
+}
+
+.B1 .souvenir_oublier{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20PX;
+    margin: 5PX 0 15PX;
+    font-weight: 600;
+}
+
+.souvenir_oublier a{
+    text-decoration: none;
+    color: blue;
+}
+
+.souvenir_oublier a:hover{
+    text-decoration: underline;
+    color: rgb(19, 123, 8);
+}
+
+.B1 .btn_connecter{
+    width: 100%;
+    height: 50PX;
+    border-radius: 40PX;
+    background: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 20PX;
+    font-weight: 600;
+    box-shadow: 0 0 10PX ;
+}
+
+.B1 .inscription{
+text-align: center;   
+font-size: 20PX;
+font-weight: 600;
+}
+
+.inscription a{
+    text-decoration: none;
+    color: blue;
+}
+
+.inscription a:hover{
+    text-decoration: underline;
+    color: rgb(16, 106, 8);
+}
+
+.logo img{
+    position: absolute;
+    left: 0;
+    box-shadow: 0 0 20PX burlywood;
+    border-radius: 100PX;
+    z-index: 10;
+    position: fixed;
+}
+
+.pied{
+    position:absolute;
+    width: 100%;
+    height: 10%;
+    background: transparent;
+    backdrop-filter: blur(5PX);
+    border: 2px solid burlywood;
+    box-shadow: 0 0 20PX burlywood;
+    bottom: 0;
+    z-index:2;
+    
+}
+
+
+#acceuil{
+    right: 0;
+    z-index: 10;
+    font-size: 25PX;
+    font-weight: 600;
+    text-decoration: none;
+    color: blue;
+    position: fixed;
+}
+
+#acceuil:hover{
+    text-decoration: underline;
+    color: green;
+}
+
+
+
+#iconnexion{
+    position: absolute;
+    right: 0;
+}
+
+.P1{
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    height: 100PX;
+    top: 10%;
+    font-size: 30px;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+}
+
+.P1 p{
+    line-height: 1.0;
+    margin: 0;
+    padding: 0;
+
+}

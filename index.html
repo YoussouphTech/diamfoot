@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Acceuil</title>
+        <style>
+body{
+display: flex;
+background-attachment: fixed;
+justify-content: center;
+background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5));
+background-size: cover;
+min-height: 150vh;
+background-repeat: no-repeat;
+margin: 0;
+padding: 0;
+}
+
+body::before{
+content:"";
+position: fixed;
+top: 0;
+left: 0;
+width: 100vw;
+height: 100vh;
+background-color: rgba(0,0,0,0.6);
+z-index: 1;
+}
+
+.top{
+    z-index: 2;
+    background: transparent;
+    backdrop-filter:blur(20PX) ;
+    width: 100%;
+    height: 15%;
+    top: 0;
+    position: fixed;
+border: 1PX solid gray;
+
+}
+
+#vid{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+#iw{
+    top: 20;
+    left: 20%;
+}
+
+#in{
+
+}
+
+
+        </style>
+    </head>
+
+    <body>
+
+<div class="top">
+    <a id="iconnexion" href="connexion.html"><button type="button">Se connecter</button></a>
+    <a href="https://wa.me/221772098535"><img id="iw" src="logo1.svg" alt="" height="60px" width="60PX"></a>
+    <img id="in" src="in.png" alt="" width="60px" height="60px">
+</div>
+
+<div class="P1">
+    <p>---DIAM FOOT Almadies 3---</p><br>
+    <p>MINI FOOT</p><br>
+    <p>25.000FCFA/Heure</p>
+</div>
+
+<div class="bottom"></div>
+
+        <video autoplay muted loop playsinline id="vid">
+            <source src="vid.mp4" type="video/mp4"; codecs="avc1.42E01E, mp4a.40.2">
+        </video>
+    <div class="pied">
+    </div>
+    </body>
+</html>
